@@ -1,0 +1,45 @@
+﻿node.exe : npm notice run shochi-candles@0.1.0 build
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Users\Hp\AppData\Roaming\npm ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (npm notice run ...les@0.1.0 build:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+npm notice run next build
+Γû▓ Next.js 16.3.0 (Turbopack)
+Γ£ô Running next.config.js took 43ms
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.0s
+  Running TypeScript ...
+  Finished TypeScript in 7.3s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/15) ...
+  Generating static pages using 11 workers (3/15) 
+  Generating static pages using 11 workers (7/15) 
+  Generating static pages using 11 workers (11/15) 
+Γ£ô Generating static pages using 11 workers (15/15) in 2.3s
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ Γùï /cart
+Γö£ Γùï /collections
+Γö£ Γùï /collections/signature
+Γö£ Γùï /contact
+Γö£ Γùï /journal
+Γö£   /journal/[slug]
+Γöé Γö£ ΓùÅ /journal/why-candlelight-changes-everything
+Γöé Γö£ ΓùÅ /journal/creating-the-perfect-evening-ritual
+Γöé Γö£ ΓùÅ /journal/how-fragrance-shapes-memory
+Γöé Γöö ΓùÅ /journal/the-art-of-slow-living
+Γö£ Γùï /our-story
+Γö£ ╞Æ /product/[slug]
+Γöö Γùï /shop
+
+
+Γùï  (Static)   prerendered as static content
+ΓùÅ  (SSG)      prerendered as static HTML (uses generateStaticParams)
+╞Æ  (Dynamic)  server-rendered on demand
+
